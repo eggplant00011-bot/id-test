@@ -1,0 +1,6 @@
+{
+  "reference_dir": "dataset/id_card",
+  "strap_hsv": null,
+  "verified_threshold": 0.7,
+  "unclear_threshold": 0.4
+}
