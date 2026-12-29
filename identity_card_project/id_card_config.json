@@ -1,6 +1,0 @@
-{
-  "reference_dir": "dataset/id_card",
-  "full_match_inliers": 25,
-  "verified_threshold": 0.7,
-  "unclear_threshold": 0.4
-}

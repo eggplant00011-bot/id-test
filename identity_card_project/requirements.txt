@@ -1,3 +1,0 @@
-mediapipe>=0.10.30
-opencv-contrib-python>=4.8
-numpy
